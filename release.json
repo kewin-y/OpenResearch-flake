@@ -1,25 +1,25 @@
 {
-  "version": "0.2.31",
-  "tag": "v0.2.31",
+  "version": "0.2.32",
+  "tag": "v0.2.32",
   "assets": {
     "x86_64-linux": {
       "desktop": {
-        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.31/OpenResearch-x86_64.AppImage",
-        "hash": "sha256-m+iiZl3oZkzkkFXIjlfVl14u/+zZzqoeadax+Ol3ptg="
+        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.32/OpenResearch-x86_64.AppImage",
+        "hash": "sha256-YeT5wtna/T64zBL7bLw+58rN1Pi9xrdGFZ4qOYuusL8="
       },
       "cli": {
-        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.31/openresearch-cli-x86_64-unknown-linux-musl.tar.gz",
-        "hash": "sha256-hK3mivJm0aLS0Kqh1i39gB+GLbztg/oJkAdXWZk3Di4="
+        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.32/openresearch-cli-x86_64-unknown-linux-musl.tar.gz",
+        "hash": "sha256-ficVFr1ji/qriwGm/43sCRNX+uB6MY1VmdyKH0D6228="
       }
     },
     "aarch64-linux": {
       "desktop": {
-        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.31/OpenResearch-aarch64.AppImage",
-        "hash": "sha256-OezFM5Y1MTmZFx2xUOQ5nmf3woviK7qlofMU/EqyWOY="
+        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.32/OpenResearch-aarch64.AppImage",
+        "hash": "sha256-jfn9XPZWM7nJW2JlEj0j5wN44sZ13CTyAeA/fQxNbcM="
       },
       "cli": {
-        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.31/openresearch-cli-aarch64-unknown-linux-musl.tar.gz",
-        "hash": "sha256-XHOlJN5I3hs6zZJdmiiF/J9FWY4xElp5C9JE13+C+0w="
+        "url": "https://github.com/alphaXiv/OpenResearch/releases/download/v0.2.32/openresearch-cli-aarch64-unknown-linux-musl.tar.gz",
+        "hash": "sha256-8mUcJV+WiksqqfgjIyj5FbBdKqCk4x/kBkfYj0NNeXc="
       }
     }
   }
